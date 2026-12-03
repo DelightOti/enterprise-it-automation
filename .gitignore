@@ -1,0 +1,40 @@
+# --- Local-only output (personal host details, ad-hoc reports) ---------------
+# Get-HostInventory.ps1 output describes personal hardware: never commit it.
+local/
+*.inventory.json
+
+# --- Virtual machine disks, configs, and installation media ------------------
+*.iso
+*.vdi
+*.vhd
+*.vhdx
+*.vmdk
+*.vbox
+*.vbox-prev
+*.vbox-tmp
+*.nvram
+*.sav
+
+# --- Secrets and credentials --------------------------------------------------
+.env
+*.pfx
+*.p12
+*.key
+*.pem
+*.clixml
+secrets/
+
+# --- Logs (generated per run; curated results go in docs/) -------------------
+logs/
+*.log
+
+# --- OS / sync clutter --------------------------------------------------------
+Thumbs.db
+desktop.ini
+
+# --- Pre-publish hardening -----------------------------------------------------
+credentials*.json
+*.jsonl
+Snapshots/
+reports/
+*.secret

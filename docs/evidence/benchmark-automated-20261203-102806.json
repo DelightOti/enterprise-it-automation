@@ -1,0 +1,43 @@
+﻿{
+    "timestamp":  "2026-12-03T15:28:06.6795247Z",
+    "environment":  {
+                        "computer":  "DC01",
+                        "os":  "Microsoft Windows Server 2025 Standard Evaluation",
+                        "vCPU":  2,
+                        "ramGB":  2.5,
+                        "hypervisor":  "VirtualBox 7.2 on Windows Hypervisor Platform (nested under VBS)",
+                        "existingManagedAccounts":  102
+                    },
+    "results":  [
+                    {
+                        "accounts":  10,
+                        "onboardSeconds":  6.59,
+                        "onboardPerAccountSeconds":  0.659,
+                        "idempotentRerunSeconds":  3.56,
+                        "offboardSeconds":  5.95,
+                        "offboardPerAccountSeconds":  0.595,
+                        "cleanupSeconds":  0.15,
+                        "onboardRunId":  "20261203-102610-61c793"
+                    },
+                    {
+                        "accounts":  50,
+                        "onboardSeconds":  13.06,
+                        "onboardPerAccountSeconds":  0.261,
+                        "idempotentRerunSeconds":  5.03,
+                        "offboardSeconds":  19.47,
+                        "offboardPerAccountSeconds":  0.389,
+                        "cleanupSeconds":  0.48,
+                        "onboardRunId":  "20261203-102626-0e0a76"
+                    },
+                    {
+                        "accounts":  100,
+                        "onboardSeconds":  23.21,
+                        "onboardPerAccountSeconds":  0.232,
+                        "idempotentRerunSeconds":  7.08,
+                        "offboardSeconds":  30.31,
+                        "offboardPerAccountSeconds":  0.303,
+                        "cleanupSeconds":  1.44,
+                        "onboardRunId":  "20261203-102704-917911"
+                    }
+                ]
+}

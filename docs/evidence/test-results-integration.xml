@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<testsuites xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="junit_schema_4.xsd" name="Pester" tests="42" errors="0" failures="0" disabled="0" time="146.135">
+  <testsuite name="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" tests="18" errors="0" failures="0" hostname="DC01" id="0" skipped="0" disabled="0" package="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" time="9.626" timestamp="2026-12-03T10:22:49">
+    <properties>
+      <property name="clr-version" value="4.0.30319.42000" />
+      <property name="user-domain" value="CORP" />
+      <property name="cwd" value="C:\WINDOWS\system32" />
+      <property name="platform" value="Microsoft Windows Server 2025 Standard Evaluation|C:\WINDOWS|\Device\Harddisk0\Partition2" />
+      <property name="machine-name" value="DC01" />
+      <property name="framework-version" value="6.2.0" />
+      <property name="os-version" value="10.0.26100" />
+      <property name="junit-version" value="4" />
+      <property name="user" value="Administrator" />
+    </properties>
+    <testcase name="Share configuration.share Engineering: ABE on, broad share permissions, exact NTFS ACL with inheritance off" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="2.130" />
+    <testcase name="Share configuration.share IT: ABE on, broad share permissions, exact NTFS ACL with inheritance off" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="0.155" />
+    <testcase name="Share configuration.share HR: ABE on, broad share permissions, exact NTFS ACL with inheritance off" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="0.133" />
+    <testcase name="Share configuration.share Finance: ABE on, broad share permissions, exact NTFS ACL with inheritance off" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="0.167" />
+    <testcase name="Share configuration.share Company: ABE on, broad share permissions, exact NTFS ACL with inheritance off" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="0.173" />
+    <testcase name="Share configuration.share Management: ABE on, broad share permissions, exact NTFS ACL with inheritance off" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="0.293" />
+    <testcase name="Share configuration.share Atlas: ABE on, broad share permissions, exact NTFS ACL with inheritance off" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="0.173" />
+    <testcase name="Effective access with real logons.fin Write \\DC01\Finance -&gt; Allow" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="0.207" />
+    <testcase name="Effective access with real logons.fin Read \\DC01\HR -&gt; Deny" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="0.072" />
+    <testcase name="Effective access with real logons.fin Read \\DC01\Engineering -&gt; Deny" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="0.057" />
+    <testcase name="Effective access with real logons.fin Read \\DC01\Company -&gt; Allow" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="0.045" />
+    <testcase name="Effective access with real logons.fin Write \\DC01\Company -&gt; Deny" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="0.042" />
+    <testcase name="Effective access with real logons.fin Read \\DC01\Management -&gt; Deny" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="0.374" />
+    <testcase name="Effective access with real logons.hr Write \\DC01\HR -&gt; Allow" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="0.322" />
+    <testcase name="Effective access with real logons.hr Read \\DC01\Finance -&gt; Deny" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="0.038" />
+    <testcase name="Effective access with real logons.mgr Write \\DC01\Management -&gt; Allow" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="0.116" />
+    <testcase name="Effective access with real logons.mgr Write \\DC01\Company -&gt; Allow" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="0.076" />
+    <testcase name="Effective access with real logons.mgr Read \\DC01\Atlas -&gt; Deny" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\FileShares.Integration.Tests.ps1" assertions="0" time="0.054" />
+  </testsuite>
+  <testsuite name="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" tests="18" errors="0" failures="0" hostname="DC01" id="1" skipped="0" disabled="0" package="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" time="58.984" timestamp="2026-12-03T10:22:59">
+    <properties>
+      <property name="clr-version" value="4.0.30319.42000" />
+      <property name="user-domain" value="CORP" />
+      <property name="cwd" value="C:\WINDOWS\system32" />
+      <property name="platform" value="Microsoft Windows Server 2025 Standard Evaluation|C:\WINDOWS|\Device\Harddisk0\Partition2" />
+      <property name="machine-name" value="DC01" />
+      <property name="framework-version" value="6.2.0" />
+      <property name="os-version" value="10.0.26100" />
+      <property name="junit-version" value="4" />
+      <property name="user" value="Administrator" />
+    </properties>
+    <testcase name="Employee lifecycle against Active Directory.Onboarding.creates all five employees and exits cleanly" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="0.081" />
+    <testcase name="Employee lifecycle against Active Directory.Onboarding.places the account in the department OU with HR attributes" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="0.049" />
+    <testcase name="Employee lifecycle against Active Directory.Onboarding.forces a password change at first logon" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="0.051" />
+    <testcase name="Employee lifecycle against Active Directory.Onboarding.grants birthright and role groups" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="0.034" />
+    <testcase name="Employee lifecycle against Active Directory.Onboarding.resolves nested AGDLP access for a manager" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="0.199" />
+    <testcase name="Employee lifecycle against Active Directory.Onboarding.gives same-name employees distinct accounts" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="0.158" />
+    <testcase name="Employee lifecycle against Active Directory.Onboarding.creates a separate admin account outside Corp and outside Domain Admins" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="0.180" />
+    <testcase name="Employee lifecycle against Active Directory.Idempotency.reports NoChange for every employee on a rerun" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="4.208" />
+    <testcase name="Employee lifecycle against Active Directory.Transfer.moves OU and swaps department groups but keeps approved project access" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="4.039" />
+    <testcase name="Employee lifecycle against Active Directory.Offboarding and rehire.disables, moves, strips every group and disables the admin account" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="4.994" />
+    <testcase name="Employee lifecycle against Active Directory.Offboarding and rehire.treats a repeated termination as NoChange" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="5.943" />
+    <testcase name="Employee lifecycle against Active Directory.Offboarding and rehire.rehires: re-enables, moves back and restores groups and admin access" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="4.980" />
+    <testcase name="Employee lifecycle against Active Directory.Failure recovery.completes an interrupted onboarding without creating a duplicate account" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="4.266" />
+    <testcase name="Employee lifecycle against Active Directory.Failure recovery.isolates a failing employee, logs the error, and converges on rerun" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="11.409" />
+    <testcase name="Employee lifecycle against Active Directory.Validation and safety.rejects invalid and duplicate rows without creating accounts, and exits 1" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="4.562" />
+    <testcase name="Employee lifecycle against Active Directory.Validation and safety.blocks the whole run when too many rows are invalid" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="0.822" />
+    <testcase name="Employee lifecycle against Active Directory.Validation and safety.blocks mass termination before disabling anyone" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="0.555" />
+    <testcase name="Employee lifecycle against Active Directory.Validation and safety.reports but never disables an employee missing from the file" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Lifecycle.Integration.Tests.ps1" assertions="0" time="4.280" />
+  </testsuite>
+  <testsuite name="\\VBoxSvr\enterprise-it-automation\tests\integration\Platform.Integration.Tests.ps1" tests="6" errors="0" failures="0" hostname="DC01" id="2" skipped="0" disabled="0" package="\\VBoxSvr\enterprise-it-automation\tests\integration\Platform.Integration.Tests.ps1" time="77.525" timestamp="2026-12-03T10:24:26">
+    <properties>
+      <property name="clr-version" value="4.0.30319.42000" />
+      <property name="user-domain" value="CORP" />
+      <property name="cwd" value="C:\WINDOWS\system32" />
+      <property name="platform" value="Microsoft Windows Server 2025 Standard Evaluation|C:\WINDOWS|\Device\Harddisk0\Partition2" />
+      <property name="machine-name" value="DC01" />
+      <property name="framework-version" value="6.2.0" />
+      <property name="os-version" value="10.0.26100" />
+      <property name="junit-version" value="4" />
+      <property name="user" value="Administrator" />
+    </properties>
+    <testcase name="Identity foundation.matches org-config (OUs, groups, nesting, delegation, privilege checks)" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Platform.Integration.Tests.ps1" assertions="0" time="6.612" />
+    <testcase name="Identity foundation.is idempotent (a deploy rerun changes nothing)" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Platform.Integration.Tests.ps1" assertions="0" time="5.996" />
+    <testcase name="Identity foundation.enforces the helpdesk delegation boundary with real credentials" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Platform.Integration.Tests.ps1" assertions="0" time="4.238" />
+    <testcase name="Identity foundation.corrects drift only in automation-managed groups" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Platform.Integration.Tests.ps1" assertions="0" time="8.840" />
+    <testcase name="Health monitoring.completes without a Critical status" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Platform.Integration.Tests.ps1" assertions="0" time="0.032" />
+    <testcase name="Health monitoring.writes a machine-readable report" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\integration\Platform.Integration.Tests.ps1" assertions="0" time="0.054" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<testsuites xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="junit_schema_4.xsd" name="Pester" tests="59" errors="0" failures="0" disabled="0" time="30.434">
+  <testsuite name="\\VBoxSvr\enterprise-it-automation\tests\unit\LabCommon.Tests.ps1" tests="12" errors="0" failures="0" hostname="DC01" id="0" skipped="0" disabled="0" package="\\VBoxSvr\enterprise-it-automation\tests\unit\LabCommon.Tests.ps1" time="24.701" timestamp="2026-12-03T10:29:30">
+    <properties>
+      <property name="clr-version" value="4.0.30319.42000" />
+      <property name="user-domain" value="CORP" />
+      <property name="cwd" value="C:\WINDOWS\system32" />
+      <property name="platform" value="Microsoft Windows Server 2025 Standard Evaluation|C:\WINDOWS|\Device\Harddisk0\Partition2" />
+      <property name="machine-name" value="DC01" />
+      <property name="framework-version" value="6.2.0" />
+      <property name="os-version" value="10.0.26100" />
+      <property name="junit-version" value="4" />
+      <property name="user" value="Administrator" />
+    </properties>
+    <testcase name="Distinguished names.converts a slash path to an OU distinguished name" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabCommon.Tests.ps1" assertions="0" time="0.385" />
+    <testcase name="Distinguished names.returns the parent container of a DN" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabCommon.Tests.ps1" assertions="0" time="0.043" />
+    <testcase name="Secret redaction.redacts sensitive keys at any depth and keeps other data" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabCommon.Tests.ps1" assertions="0" time="0.083" />
+    <testcase name="Secret redaction.redacts SecureString and PSCredential values whatever the key" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabCommon.Tests.ps1" assertions="0" time="0.205" />
+    <testcase name="Random passwords.returns a read-only SecureString of the requested length" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabCommon.Tests.ps1" assertions="0" time="0.230" />
+    <testcase name="Random passwords.always contains upper, lower, digit and symbol characters" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabCommon.Tests.ps1" assertions="0" time="0.604" />
+    <testcase name="Random passwords.does not repeat across 200 generations" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabCommon.Tests.ps1" assertions="0" time="1.461" />
+    <testcase name="Random passwords.rejects lengths below 14" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabCommon.Tests.ps1" assertions="0" time="0.153" />
+    <testcase name="Structured audit log.writes one JSON object per line with correlation fields" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabCommon.Tests.ps1" assertions="0" time="0.369" />
+    <testcase name="Structured audit log.never writes a secret value to disk" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabCommon.Tests.ps1" assertions="0" time="0.098" />
+    <testcase name="Structured audit log.still records during a -WhatIf dry run" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabCommon.Tests.ps1" assertions="0" time="0.193" />
+    <testcase name="Structured audit log.rejects an unknown result value" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabCommon.Tests.ps1" assertions="0" time="0.133" />
+  </testsuite>
+  <testsuite name="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" tests="36" errors="0" failures="0" hostname="DC01" id="1" skipped="0" disabled="0" package="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" time="4.638" timestamp="2026-12-03T10:29:55">
+    <properties>
+      <property name="clr-version" value="4.0.30319.42000" />
+      <property name="user-domain" value="CORP" />
+      <property name="cwd" value="C:\WINDOWS\system32" />
+      <property name="platform" value="Microsoft Windows Server 2025 Standard Evaluation|C:\WINDOWS|\Device\Harddisk0\Partition2" />
+      <property name="machine-name" value="DC01" />
+      <property name="framework-version" value="6.2.0" />
+      <property name="os-version" value="10.0.26100" />
+      <property name="junit-version" value="4" />
+      <property name="user" value="Administrator" />
+    </properties>
+    <testcase name="Input validation.accepts a valid row and normalizes case" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.318" />
+    <testcase name="Input validation.rejects a malformed EmployeeId" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.149" />
+    <testcase name="Input validation.rejects an unknown department" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.013" />
+    <testcase name="Input validation.rejects a title from another department" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.019" />
+    <testcase name="Input validation.rejects an unknown status" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.025" />
+    <testcase name="Input validation.rejects an impossible date" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.036" />
+    <testcase name="Input validation.rejects digits in a name" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.017" />
+    <testcase name="Input validation.rejects an empty last name" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.022" />
+    <testcase name="Input validation.accepts apostrophes, hyphens and spaces in names" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.103" />
+    <testcase name="Input validation.rejects EVERY row that shares a duplicated EmployeeId" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.093" />
+    <testcase name="Input validation.throws when a required column is missing" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.113" />
+    <testcase name="Account naming.normalizes accents and punctuation" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.082" />
+    <testcase name="Account naming.truncates to the 20-character sAMAccountName limit" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.085" />
+    <testcase name="Account naming.adds a numeric suffix on collision (case-insensitive)" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.066" />
+    <testcase name="Account naming.keeps suffixed names within 20 characters" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.036" />
+    <testcase name="Account naming.derives admin account names with the adm- prefix within 20 characters" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.038" />
+    <testcase name="Role to group mapping.gives a manager the department group plus GG-Managers" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.070" />
+    <testcase name="Role to group mapping.never treats manually approved project groups as managed" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.066" />
+    <testcase name="Lifecycle planning.onboards a new employee into the department OU with birthright groups" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.265" />
+    <testcase name="Lifecycle planning.gives two new people with the same name distinct accounts in one run" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.086" />
+    <testcase name="Lifecycle planning.creates a separate admin account for a Systems Administrator" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.250" />
+    <testcase name="Lifecycle planning.is idempotent: an account that matches the record produces NoChange" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.558" />
+    <testcase name="Lifecycle planning.transfers departments: moves OU, swaps managed groups, preserves unmanaged access" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.091" />
+    <testcase name="Lifecycle planning.promotes within a department: adds GG-Managers without moving" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.110" />
+    <testcase name="Lifecycle planning.updates a name change without renaming the account" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.077" />
+    <testcase name="Lifecycle planning.offboards: disable, move to Disabled, remove ALL groups, disable the admin account" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.094" />
+    <testcase name="Lifecycle planning.reports a completed offboarding as NoChange on rerun" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.053" />
+    <testcase name="Lifecycle planning.skips a terminated employee who never had an account" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.046" />
+    <testcase name="Lifecycle planning.rehires: enables, moves back and restores birthright groups" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.082" />
+    <testcase name="Lifecycle planning.disables the admin account when a Systems Administrator changes role" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.076" />
+    <testcase name="Lifecycle planning.reports, but never offboards, an active account missing from the file" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.062" />
+    <testcase name="Lifecycle planning.refuses to act when two AD accounts share an employeeID" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.041" />
+    <testcase name="Safety circuit breakers.blocks a feed with more than 10% invalid rows" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.107" />
+    <testcase name="Safety circuit breakers.blocks mass terminations above max(5, 10% of active accounts)" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.089" />
+    <testcase name="Safety circuit breakers.uses a floor of 5 for small organizations" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.047" />
+    <testcase name="Safety circuit breakers.does not count already-disabled accounts as new terminations" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabLifecycle.Tests.ps1" assertions="0" time="0.084" />
+  </testsuite>
+  <testsuite name="\\VBoxSvr\enterprise-it-automation\tests\unit\LabMonitoring.Tests.ps1" tests="11" errors="0" failures="0" hostname="DC01" id="2" skipped="0" disabled="0" package="\\VBoxSvr\enterprise-it-automation\tests\unit\LabMonitoring.Tests.ps1" time="1.095" timestamp="2026-12-03T10:29:59">
+    <properties>
+      <property name="clr-version" value="4.0.30319.42000" />
+      <property name="user-domain" value="CORP" />
+      <property name="cwd" value="C:\WINDOWS\system32" />
+      <property name="platform" value="Microsoft Windows Server 2025 Standard Evaluation|C:\WINDOWS|\Device\Harddisk0\Partition2" />
+      <property name="machine-name" value="DC01" />
+      <property name="framework-version" value="6.2.0" />
+      <property name="os-version" value="10.0.26100" />
+      <property name="junit-version" value="4" />
+      <property name="user" value="Administrator" />
+    </properties>
+    <testcase name="Disk thresholds.is Pass at 50% free" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabMonitoring.Tests.ps1" assertions="0" time="0.120" />
+    <testcase name="Disk thresholds.is Warn at 19.9% free" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabMonitoring.Tests.ps1" assertions="0" time="0.025" />
+    <testcase name="Disk thresholds.is Fail at 9.5% free" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabMonitoring.Tests.ps1" assertions="0" time="0.008" />
+    <testcase name="Privileged group baseline.passes when membership matches the baseline" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabMonitoring.Tests.ps1" assertions="0" time="0.070" />
+    <testcase name="Privileged group baseline.fails on an unexpected member (privilege escalation)" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabMonitoring.Tests.ps1" assertions="0" time="0.056" />
+    <testcase name="Privileged group baseline.warns when an expected member is missing" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabMonitoring.Tests.ps1" assertions="0" time="0.034" />
+    <testcase name="Known issues and overall status.marks a matching non-passing check as Pass but keeps the reason visible" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabMonitoring.Tests.ps1" assertions="0" time="0.070" />
+    <testcase name="Known issues and overall status.leaves unrelated checks untouched" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabMonitoring.Tests.ps1" assertions="0" time="0.039" />
+    <testcase name="Known issues and overall status.rolls up to Healthy" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabMonitoring.Tests.ps1" assertions="0" time="0.118" />
+    <testcase name="Known issues and overall status.rolls up to Degraded" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabMonitoring.Tests.ps1" assertions="0" time="0.006" />
+    <testcase name="Known issues and overall status.rolls up to Critical" status="Passed" classname="\\VBoxSvr\enterprise-it-automation\tests\unit\LabMonitoring.Tests.ps1" assertions="0" time="0.009" />
+  </testsuite>
+</testsuites>

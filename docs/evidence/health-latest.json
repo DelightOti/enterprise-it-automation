@@ -1,0 +1,294 @@
+﻿{
+    "timestamp":  "2026-12-03T15:25:43.5113596Z",
+    "runId":  "20261203-102522-381ef7",
+    "computer":  "DC01",
+    "overall":  "Degraded",
+    "counts":  {
+                   "pass":  37,
+                   "warn":  3,
+                   "fail":  0,
+                   "knownIssues":  1
+               },
+    "checks":  [
+                   {
+                       "Category":  "Directory",
+                       "Name":  "Service ADWS",
+                       "Status":  "Pass",
+                       "Detail":  "Running",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "Service DFSR",
+                       "Status":  "Pass",
+                       "Detail":  "Running",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "Service DNS",
+                       "Status":  "Pass",
+                       "Detail":  "Running",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "Service Kdc",
+                       "Status":  "Pass",
+                       "Detail":  "Running",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "Service Netlogon",
+                       "Status":  "Pass",
+                       "Detail":  "Running",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "Service NTDS",
+                       "Status":  "Pass",
+                       "Detail":  "Running",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "Service W32Time",
+                       "Status":  "Pass",
+                       "Detail":  "Running",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "Previous shutdown was clean",
+                       "Status":  "Pass",
+                       "Detail":  "no 6008 event",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "AD database (ESE) has no errors since boot",
+                       "Status":  "Pass",
+                       "Detail":  "7 ESE events (0 errors); IDs: 701,700,330,326,105,102",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "SysvolReady = 1",
+                       "Status":  "Pass",
+                       "Detail":  "1",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "SYSVOL and NETLOGON shared",
+                       "Status":  "Pass",
+                       "Detail":  "NETLOGON,SYSVOL",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "DFSR SYSVOL state = 4 (Normal)",
+                       "Status":  "Pass",
+                       "Detail":  "State=4",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "No DFSR dirty-shutdown events (2212/2213)",
+                       "Status":  "Pass",
+                       "Detail":  "none",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "dcdiag Services",
+                       "Status":  "Pass",
+                       "Detail":  "passed",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "dcdiag Advertising",
+                       "Status":  "Pass",
+                       "Detail":  "passed",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "dcdiag NetLogons",
+                       "Status":  "Pass",
+                       "Detail":  "passed",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "dcdiag SysVolCheck",
+                       "Status":  "Pass",
+                       "Detail":  "passed",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "dcdiag KnowsOfRoleHolders",
+                       "Status":  "Pass",
+                       "Detail":  "passed",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "dcdiag RidManager",
+                       "Status":  "Pass",
+                       "Detail":  "passed",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "dcdiag Replications",
+                       "Status":  "Pass",
+                       "Detail":  "passed",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "dcdiag MachineAccount",
+                       "Status":  "Pass",
+                       "Detail":  "passed",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Directory",
+                       "Name":  "dcdiag DNS (basic)",
+                       "Status":  "Pass",
+                       "Detail":  "passed",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Events",
+                       "Name":  "Microsoft-Windows-TPM-WMI/1801",
+                       "Status":  "Pass",
+                       "Detail":  "4 event(s), last 2026-12-03 10:03",
+                       "KnownIssue":  "Secure Boot CA 2023 update cannot apply: DC01 boots legacy BIOS (no UEFI/Secure Boot). Requires a UEFI rebuild; accepted for the lab."
+                   },
+                   {
+                       "Category":  "Events",
+                       "Name":  "NETLOGON/5774",
+                       "Status":  "Warn",
+                       "Detail":  "1 event(s), last 2026-12-02 20:18",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Events",
+                       "Name":  "Microsoft-Windows-Kernel-Power/41",
+                       "Status":  "Warn",
+                       "Detail":  "1 event(s), last 2026-12-02 23:17",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Events",
+                       "Name":  "EventLog/6008",
+                       "Status":  "Warn",
+                       "Detail":  "1 event(s), last 2026-12-02 20:17",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Capacity",
+                       "Name":  "Disk C: free space",
+                       "Status":  "Pass",
+                       "Detail":  "74.2% free",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "FileShares",
+                       "Name":  "Share Engineering",
+                       "Status":  "Pass",
+                       "Detail":  "C:\\Shares\\Engineering, ABE=AccessBased",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "FileShares",
+                       "Name":  "Share IT",
+                       "Status":  "Pass",
+                       "Detail":  "C:\\Shares\\IT, ABE=AccessBased",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "FileShares",
+                       "Name":  "Share HR",
+                       "Status":  "Pass",
+                       "Detail":  "C:\\Shares\\HR, ABE=AccessBased",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "FileShares",
+                       "Name":  "Share Finance",
+                       "Status":  "Pass",
+                       "Detail":  "C:\\Shares\\Finance, ABE=AccessBased",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "FileShares",
+                       "Name":  "Share Company",
+                       "Status":  "Pass",
+                       "Detail":  "C:\\Shares\\Company, ABE=AccessBased",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "FileShares",
+                       "Name":  "Share Management",
+                       "Status":  "Pass",
+                       "Detail":  "C:\\Shares\\Management, ABE=AccessBased",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "FileShares",
+                       "Name":  "Share Atlas",
+                       "Status":  "Pass",
+                       "Detail":  "C:\\Shares\\Atlas, ABE=AccessBased",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Security",
+                       "Name":  "Privileged group baseline: Administrators",
+                       "Status":  "Pass",
+                       "Detail":  "",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Security",
+                       "Name":  "Privileged group baseline: Domain Admins",
+                       "Status":  "Pass",
+                       "Detail":  "",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Security",
+                       "Name":  "Privileged group baseline: Enterprise Admins",
+                       "Status":  "Pass",
+                       "Detail":  "",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Security",
+                       "Name":  "Privileged group baseline: Schema Admins",
+                       "Status":  "Pass",
+                       "Detail":  "",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Security",
+                       "Name":  "Audit log folder restricted to SYSTEM + Administrators",
+                       "Status":  "Pass",
+                       "Detail":  "NT AUTHORITY\\SYSTEM, BUILTIN\\Administrators",
+                       "KnownIssue":  null
+                   },
+                   {
+                       "Category":  "Automation",
+                       "Name":  "Last lifecycle run",
+                       "Status":  "Pass",
+                       "Detail":  "20261203-102352-4fe6df: Success (exit 0)",
+                       "KnownIssue":  null
+                   }
+               ]
+}

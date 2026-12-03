@@ -1,0 +1,32 @@
+﻿{
+    "timestamp":  "2026-12-03T17:43:37.1418486Z",
+    "attempts":  [
+                     {
+                         "employeeId":  "E85001",
+                         "seconds":  150.2,
+                         "verified":  true,
+                         "problems":  [
+
+                                      ]
+                     },
+                     {
+                         "employeeId":  "E85002",
+                         "seconds":  144,
+                         "verified":  true,
+                         "problems":  [
+
+                                      ]
+                     },
+                     {
+                         "employeeId":  "E85003",
+                         "seconds":  186.2,
+                         "verified":  false,
+                         "problems":  [
+                                          "missing groups: GG-Managers"
+                                      ]
+                     }
+                 ],
+    "verifiedCount":  2,
+    "failedCount":  1,
+    "meanVerifiedSeconds":  147.1
+}
